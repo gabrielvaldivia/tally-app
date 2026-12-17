@@ -1,0 +1,15 @@
+:root { color-scheme: light dark; }
+body {
+  margin: 0;
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  background: Canvas;
+  color: CanvasText;
+}
+main { max-width: 640px; margin: 0 auto; padding: 48px 24px 80px; }
+h1 { font-size: 34px; line-height: 1.15; margin: 0 0 8px; }
+h2 { font-size: 20px; margin: 36px 0 8px; }
+.lead { font-size: 21px; margin-top: 0; }
+.date, .back { color: GrayText; margin-top: 0; }
+a { color: #0a84ff; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
